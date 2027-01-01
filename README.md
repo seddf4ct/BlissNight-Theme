@@ -31,6 +31,8 @@ Then apply each part as described below. To install by hand, copy the files to t
 ### Font
 Install [JetBrainsMono Nerd Font](https://www.nerdfonts.com/font-downloads).
 
+Then set it as the **Window title** font, size 10, in System Settings → Text & Fonts. The title bar is short, so taller fonts get the bottom of their letters cut off.
+
 ### Colors
 - File: `BlissNight.colors` → `~/.local/share/color-schemes/`
 - Apply: System Settings → Colors & Themes → Colors
