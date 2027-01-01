@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "juxtopposed.contact@gmail.com",
+                "Name": "juxtopposed"
+            }
+        ],
+        "Category": "",
+        "Description": "JuxPlasma by juxtopposed (modified from Ned by jomada), squared and recolored",
+        "EnabledByDefault": true,
+        "Id": "BlissNight",
+        "License": "GPL-3.0-only",
+        "Name": "BlissNight",
+        "Version": "1.0",
+        "Website": "juxtopposed.com"
+    },
+    "X-Plasma-API": "5.0"
+}

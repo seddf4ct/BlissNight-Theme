@@ -1,0 +1,65 @@
+entry {
+    placeholder: "Search";
+    text-color: #e3e3e3;
+    placeholder-color: #96aac3;
+    cursor-color: #01c574;
+    padding: 8px 0 8px 8px;
+}
+
+configuration {
+    font: "JetBrainsMono Nerd Font 12";
+    lines: 10;
+    fixed-num-lines: true;
+    padding: 10px;
+}
+
+inputbar {
+    children: [entry];
+}
+
+* {
+    separatorcolor: transparent;
+    selected-normal-background: #1c3566;
+    selected-normal-foreground: #ffffff;
+    normal-background: rgba(255,255,255, 0%);
+    alternate-normal-background: rgba(255,255,255, 0%);
+}
+
+mainbox {
+    border: 2px;
+    border-color: #14284f;
+    border-radius: 0;
+    padding: 10px;
+}
+
+window {
+    border-radius: 0;
+    border: 1px solid;
+    border-color: #050b1e;
+    background-color: rgba(8,17,42,70%);
+    padding: 0px;
+    width: 30%;
+}
+
+
+listview {
+    lines: 10;
+}
+
+element {
+    padding: 10px 10px;
+    height: 50px;
+    border-radius: 0;
+    children: [ element-text, element-icon ];
+}
+
+element-text {
+    text-color: #e3e3e3;
+}
+
+#scrollbar {
+    handle-color: #01b3a8;
+    handle-width: 4px ;
+    padding: 0;
+}
+

@@ -1,0 +1,14 @@
+[SddmGreeterTheme]
+Name=BlissAstronaut
+Description=sddm-astronaut-theme by keyitdev, in BlissNight colors
+Author=keyitdev
+Website=https://github.com/Keyitdev/sddm-astronaut-theme
+License=GPL-3.0-or-later
+Type=sddm-theme
+Version=1.4
+ConfigFile=Themes/blissnight.conf
+MainScript=Main.qml
+TranslationsDirectory=translations
+Theme-Id=BlissAstronaut
+Theme-API=2.0
+QtVersion=6

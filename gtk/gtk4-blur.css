@@ -1,0 +1,15 @@
+/* BlissNight: see-through GTK windows, blurred by KWin. Last number: 0 clear, 1 solid. */
+@define-color bliss_win rgba(8, 17, 42, 0.7);
+window.background, dialog.background { background-color: @bliss_win; }
+window.background > box, window.background > grid, window.background > stack, window.background > overlay,
+window.background > paned, window.background viewport, window.background notebook > stack { background-color: transparent; }
+headerbar, .titlebar:not(.default-decoration) { background-color: transparent; background-image: none; border-color: rgba(28, 53, 102, 0.6); box-shadow: none; }
+window.background list, window.background listview, window.background treeview.view:not(:selected), window.background iconview:not(:selected) { background-color: transparent; }
+/* libadwaita apps take their colors from these */
+:root {
+  --window-bg-color: rgba(8, 17, 42, 0.7); --view-bg-color: transparent;
+  --headerbar-bg-color: transparent; --headerbar-backdrop-color: transparent;
+  --sidebar-bg-color: transparent; --sidebar-backdrop-color: transparent;
+  --secondary-sidebar-bg-color: transparent; --secondary-sidebar-backdrop-color: transparent;
+  --accent-bg-color: #0a7a4a; --accent-color: #01c574;
+}

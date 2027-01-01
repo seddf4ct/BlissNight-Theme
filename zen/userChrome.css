@@ -1,0 +1,12 @@
+/* BlissNight: see-through Zen frame, blurred by KWin. Web pages are not touched.
+   Last number in rgba() is how solid it is: 0 clear, 1 solid. */
+.zen-browser-generic-background::after {
+  background: rgba(8, 17, 42, 0.7) !important;
+}
+.zen-browser-generic-background::before {
+  background: transparent !important;
+}
+/* the toolbar layer sits on top of the window layer; keep it only when it floats over a page */
+:root:not([zen-compact-mode="true"]) .zen-toolbar-background::after {
+  background: transparent !important;
+}
