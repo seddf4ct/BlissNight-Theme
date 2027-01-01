@@ -36,8 +36,7 @@ If you like the look, please support [Juxtopposed](https://ko-fi.com/juxtopposed
 
 ## Shown, but not included
 
-- The dark Bliss wallpaper: maker unknown to me. The original Bliss photo is by Charles O'Rear, owned by Microsoft.
-- Bog's cursor pack: maker's page unknown to me.
+- The dark Bliss wallpaper: [Microsoft's remake](https://www.pcgamer.com/software/windows/microsoft-has-dropped-two-new-bliss-inspired-wallpapers-to-thank-windows-11-insiders-but-you-can-download-them-as-themes-too/) of the Windows XP wallpaper, © Microsoft. The original Bliss photo was taken by Charles O'Rear.
 
 ## App icons
 

@@ -1,6 +1,6 @@
 # BlissNight Theme
 
-A dark, square, see-through theme for KDE Plasma 6, with colors taken from a night version of the Bliss wallpaper: deep blue sky, green hills.
+A dark, square, see-through theme for KDE Plasma 6, with colors taken from the dark version of Microsoft's new Bliss wallpaper: deep blue sky, green hills.
 
 It grew out of [Mystical Blue Theme](https://github.com/juxtopposed/Mystical-Blue-Theme) by [Juxtopposed](https://github.com/juxtopposed). The Plasma style, window frame, color scheme and Rofi layout are changed versions of that work. Everyone else whose work is in here is listed in [CREDITS.md](CREDITS.md).
 
@@ -120,12 +120,9 @@ app.zen_browser.zen
 ### Dynamic Tiling
 Install [Krohnkite](https://codeberg.org/anametologin/Krohnkite) and enable it in System Settings → Window Management → KWin Scripts.
 
-## Not Included
+## Wallpaper
 
-- **Wallpaper.** The pictures show a dark Bliss wallpaper (`bliss-dark-mode`, 3840x2160). I don't know who made it or under what license, so it is not in this repo.
-- **Cursor.** I use Bog's cursor pack, for which I found no license either. If you have the Windows pack, `tools/bogcursor.py PACK_FOLDER` converts it for KDE and turns its purple green. It needs Pillow, `xcursorgen` and the Breeze cursors.
-
-If you made one of these, please open an issue and I will credit you properly.
+The wallpaper in the pictures is the dark version of the [Bliss remake by Microsoft](https://www.pcgamer.com/software/windows/microsoft-has-dropped-two-new-bliss-inspired-wallpapers-to-thank-windows-11-insiders-but-you-can-download-them-as-themes-too/). It belongs to Microsoft, so it is not in this repo. I used [this 4K copy](https://4kwallpapers.com/abstract/bliss-dark-mode-29075.html).
 
 ## How It Was Made
 
