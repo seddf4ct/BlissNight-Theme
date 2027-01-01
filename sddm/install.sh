@@ -18,6 +18,6 @@ mkdir -p /etc/sddm.conf.d
 printf '[Theme]\nCurrent=BlissAstronaut\n' > "$conf"
 echo "Done. It shows after the next log out."
 # /etc/sddm.conf is read last, so a theme set there wins
-if grep -qs '^[[:space:]]*Current=' /etc/sddm.conf; then
+if grep -s '^[[:space:]]*Current=' /etc/sddm.conf | grep -qv '=BlissAstronaut[[:space:]]*$'; then
   echo "! /etc/sddm.conf also sets a theme and wins. Change its Current= line to: Current=BlissAstronaut"
 fi
