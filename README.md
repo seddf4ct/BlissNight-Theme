@@ -60,6 +60,21 @@ python3 icons/build.py Gold '#d4af37'        # any color of your own
 
 `python3 icons/iconscan.py ~/.local/share/icons/YAMIS-BlissGreen` lists installed apps that still have no icon.
 
+### Tray Icons
+Some apps draw their own tray icon and ignore the icon theme. [Panel Colorizer](https://github.com/luisbocanegra/plasma-panel-colorizer) can swap those for themed ones.
+
+1. Add the Panel Colorizer widget to the panel that has the tray.
+2. Run the script:
+
+```bash
+python3 icons/tray_icons.py      # on
+python3 icons/tray_icons.py off  # off, with your old settings back
+```
+
+It covers Claude, Discord, Clipguin, Heroic and Spotify. Add more in `ICONS` at the top of the script. If Panel Colorizer was off, it is turned on with all its looks off, so only the icons change.
+
+Two limits: the swap does not reach icons hidden behind the tray arrow, and a swapped icon no longer shows unread dots.
+
 ### Rofi
 - File: `rofi/config.rasi` → `~/.config/rofi/`
 - Needs [Rofi](https://github.com/davatorium/rofi).

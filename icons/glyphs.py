@@ -57,7 +57,14 @@ LINKS = {'claude-desktop': 'claude', 'latte-dock-ng': 'latte-dock', 'kde-framewo
          'media-optical-audio': 'devices/scalable/media-optical', 'input-keyboard-virtual': 'devices/scalable/input-keyboard',
          'network-wireless-symbolic': 'devices/scalable/network-wireless', 'network-wired-symbolic': 'devices/scalable/network-wired',
          'applications-system-symbolic': 'categories/scalable/applications-system', 'plasma-symbolic': 'preferences/scalable/plasma',
-         'plasma-browser-integration': 'preferences/scalable/plasma', 'system-user-prompt': 'dialog-password', 'get-hot-new-stuff': 'muondiscover'}
+         'plasma-browser-integration': 'preferences/scalable/plasma', 'system-user-prompt': 'dialog-password', 'get-hot-new-stuff': 'muondiscover',
+         # system tray
+         'otter-pkg-updates': 'otter-pkg', 'kdeconnectindicator': 'status/scalable/kdeconnectindicatordark',
+         'com.dec05eba.gpu_screen_recorder.tray-idle': 'status/scalable/simplescreenrecorder-idle',
+         'com.dec05eba.gpu_screen_recorder.tray-paused': 'status/scalable/simplescreenrecorder-paused',
+         'com.dec05eba.gpu_screen_recorder.tray-recording': 'status/scalable/simplescreenrecorder-recording',
+         'audio-input-microphone-symbolic': 'devices/scalable/audio-input-microphone',
+         'input-caps-on-symbolic': 'status/scalable/input-caps-on', 'brightness-high': 'status/scalable/brightness-high-symbolic'}
 
 def svg(d):
     kind, d = d if isinstance(d, tuple) else ('fill', d)

@@ -29,6 +29,7 @@ If you like the look, please support [Juxtopposed](https://ko-fi.com/juxtopposed
 
 - [Yet Another Monochrome Icon Set](https://bitbucket.org/dirn-typo/yet-another-monochrome-icon-set) by Dirn, GPL-3.0. `icons/build.py` recolors your copy.
 - [Better Blur DX](https://github.com/xarblu/kwin-effects-better-blur-dx) by xarblu, a fork of [kwin-effects-forceblur](https://github.com/taj-ny/kwin-effects-forceblur) by taj-ny.
+- [Panel Colorizer](https://github.com/luisbocanegra/plasma-panel-colorizer) by Luis Bocanegra. `icons/tray_icons.py` sets it up.
 - [Krohnkite](https://codeberg.org/anametologin/Krohnkite) by Eon S. Jeon, now kept up by anametologin.
 - [GTK-NoCSD](https://codeberg.org/MorsMortium/GTK-NoCSD) by MorsMortium.
 - [Rofi](https://github.com/davatorium/rofi), [Ghostty](https://ghostty.org), [Zen Browser](https://zen-browser.app).
