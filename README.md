@@ -4,6 +4,9 @@ A dark, square, see-through theme for KDE Plasma 6, with colors taken from the d
 
 It grew out of [Mystical Blue Theme](https://github.com/juxtopposed/Mystical-Blue-Theme) by [Juxtopposed](https://github.com/juxtopposed). The Plasma style, window frame, color scheme and Rofi layout are changed versions of that work. Everyone else whose work is in here is listed in [CREDITS.md](CREDITS.md).
 
+> [!NOTE]
+> **AI disclaimer:** this project contains AI-generated code.
+
 ![Desktop with Ghostty, Dolphin and System Settings](images/desktop.jpg)
 ![Rofi](images/rofi.jpg)
 ![Login screen](images/login.jpg)
